@@ -1,0 +1,35 @@
+/ (your project's root folder)
+├── App.tsx
+├── index.html
+├── index.tsx
+├── manifest.json
+├── metadata.json
+├── sw.js
+├── types.ts
+├── components/
+│   ├── AddCustomerModal.tsx
+│   ├── AddItemModal.tsx
+│   ├── AddTransactionModal.tsx
+│   ├── AllTransactionsList.tsx
+│   ├── BottomNav.tsx
+│   ├── CustomerDetail.tsx
+│   ├── CustomerList.tsx
+│   ├── DashboardSummary.tsx
+│   ├── Header.tsx
+│   ├── InstallBanner.tsx
+│   ├── ItemsList.tsx
+│   ├── SettingsPage.tsx
+│   └── icons/
+│       ├── ArrowLeftIcon.tsx
+│       ├── CogIcon.tsx
+│       ├── CubeIcon.tsx
+│       ├── DownloadIcon.tsx
+│       ├── PhoneIcon.tsx
+│       ├── PlusIcon.tsx
+│       ├── TagIcon.tsx
+│       ├── UploadIcon.tsx
+│       ├── UserIcon.tsx
+│       ├── UsersIcon.tsx
+│       └── XIcon.tsx
+└── utils/
+    └── helpers.ts
